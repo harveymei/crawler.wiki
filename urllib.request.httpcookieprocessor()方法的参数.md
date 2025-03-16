@@ -8,6 +8,7 @@ urllib.request.HTTPCookieProcessor(cookiejar=None)
 2. 参数说明
 参数	类型	说明
 cookiejar	http.cookiejar.CookieJar	用于存储和管理 Cookie 的对象（可选）。如果为 None，将使用默认的 CookieJar。
+
 3. 使用示例
 （1）使用 HTTPCookieProcessor 处理 Cookie
 
